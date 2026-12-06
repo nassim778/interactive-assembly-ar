@@ -20,10 +20,10 @@ Unity 6 (6000.3.7f1) - Vuforia Engine 11.4.4 - C# - Blender 5.3 - Android 10 min
 |---|---|
 | `Unity_Project/` | Projet Unity |
 | `Blender/` | Modèle Blender et script de modélisation |
-| `Vuforia/` | Affiche cible, base Vuforia, documentation des cibles |
+| `Vuforia/` | Affiche cible et base Vuforia |
 | `APK/` | `Application_AR.apk` |
-| `Documentation/` | Rapport, manuel utilisateur, README |
-| `Tests/` | Tests de reconnaissance, d'interactions et Android |
+| `Documentation/` | Rapport (avec la documentation de la cible en annexe), manuel utilisateur, README |
+| `Tests/` | Tests.pdf : reconnaissance, interactions et Android |
 | `Presentation/` | Support de soutenance |
 
 ## Installer l'application

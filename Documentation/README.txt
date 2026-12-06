@@ -29,11 +29,10 @@ Blender/              modele Blender (.blend) et script de modelisation
 Vuforia/
   ImageTargets/       affiche cible (.jpg et .pdf a imprimer en A4)
   TargetDatabase/     base Vuforia telechargee (.unitypackage)
-  Documentation_Cibles.pdf
 APK/                  Application_AR.apk
-Documentation/        Rapport.pdf, Manuel_Utilisateur.pdf, README.txt
-Tests/                Tests_Reconnaissance.pdf, Tests_Interactions.pdf,
-                      Tests_Android.pdf
+Documentation/        Rapport.pdf (avec en annexe la documentation de la cible),
+                      Manuel_Utilisateur.pdf, README.txt
+Tests/                Tests.pdf (reconnaissance, interactions, Android)
 Presentation/         Soutenance.pdf
 
 
