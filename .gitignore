@@ -1,0 +1,35 @@
+# Unity generated folders
+Unity_Project/[Ll]ibrary/
+Unity_Project/[Tt]emp/
+Unity_Project/[Ll]ogs/
+Unity_Project/[Oo]bj/
+Unity_Project/[Bb]uild/
+Unity_Project/[Bb]uilds/
+Unity_Project/[Uu]ser[Ss]ettings/
+Unity_Project/.utmp/
+Unity_Project/QCAR/
+Unity_Project/.vs/
+Unity_Project/.vscode/
+Unity_Project/.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Vuforia license key (paste it again in Window > Vuforia Configuration)
+Unity_Project/Assets/Resources/VuforiaConfiguration.asset
+Unity_Project/Assets/Resources/VuforiaConfiguration.asset.meta
+
+# Android build debug folders (not to ship)
+APK/*_BackUpThisFolder_ButDontShipItWithYourGame/
+APK/*_DoNotShip/
+
+# Blender backups
+*.blend1
+
+# Working files
+Documentation/_sources/
+GUIDE_ETAPES.md
+__pycache__/
